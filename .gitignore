@@ -3,3 +3,8 @@ code-review
 codebase-design
 diagnosing-bugs
 tdd
+
+# Hide private sources
+find-skills/references/*
+!find-skills/references/skills-by-vercel.md
+!find-skills/references/smithery.md
